@@ -1,0 +1,31 @@
+Step 1: Open the black box
+In your Chromebook's app menu (where all your apps are), look for a folder named Linux Apps.
+Inside that folder, click on an app called Terminal. It has an icon of a black square. When it opens, you will see a completely black window with some white text.
+
+Step 2: Copy and paste the first line
+Use your mouse to highlight and copy the line of text below (the one starting with "sudo"):
+
+sudo apt update && sudo apt install python3-pip python3-tk firefox-esr -y
+
+Now, move your mouse inside that black Terminal window and right-click with your mouse. The text will instantly appear there.
+Press the Enter key on your keyboard. You will see the window start typing lots of lines by itself. Do not touch anything and wait for it to stop completely. You will know it is done when the text stops moving and your name pops up again at the bottom.
+
+Step 3: Copy and paste the second line
+Now do the exact same thing with this second line of text below (the one starting with "pip3"):
+
+pip3 install pillow pyautogui pynput --break-system-packages
+
+Copy it, right-click inside the black Terminal window to paste it, and press the Enter key on your keyboard. Wait a few moments for it to finish loading.
+
+Step 4: How to use it to draw on internet games
+Now everything is ready, and you have installed a special internet browser meant for the robot.
+
+Go back to your Chromebook app menu and reopen that Linux Apps folder.
+
+You will see a new app icon there called Firefox. Open this specific Firefox (do not use your regular Google Chrome browser!).
+
+Inside this Firefox browser, open the drawing game website you want to play.
+
+Open your drawing bot program, move your mouse cursor over the game's drawing canvas, and press CTRL + ALT + S on your keyboard.
+
+The robot will immediately take over your mouse and start printing the drawing for you!
