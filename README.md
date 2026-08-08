@@ -1,4 +1,4 @@
-TapTooPrinter
+TapTooPrinter - 2DPrinter on FlockMod
 A fast, lightweight Python auto-draw bot designed to convert images or generated text into black-and-white line sketches and "print" them automatically onto any digital canvas (like in-game drawing boards, MS Paint, etc.) by simulating precise mouse movements.
 
 🛠️ Complete Setup Guide (From Scratch)
